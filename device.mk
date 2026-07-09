@@ -223,6 +223,9 @@ PRODUCT_COPY_FILES += \
 # Kaeru
 $(call soong_config_set_bool,fastbootd,bypass_lock_state,true)
 
+# ION
+$(call soong_config_set_bool,libion,legacy_impl,true)
+
 # Light
 PRODUCT_PACKAGES += \
     android.hardware.light-service.lineage
