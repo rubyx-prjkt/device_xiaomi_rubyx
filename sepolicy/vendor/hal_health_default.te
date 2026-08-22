@@ -1,4 +1,5 @@
 r_dir_file(hal_health_default, sysfs_batteryinfo)
+allow hal_health_default sysfs_batteryinfo:file rw_file_perms;
 r_dir_file(hal_health_default, sysfs_pwrinfo)
 rw_dir_file(hal_health_default, sysfs_power_supply)
 allow hal_health_default sysfs:file { getattr open read };
