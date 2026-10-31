@@ -2,6 +2,10 @@
   "Sensors": [
     {
       "Name": "CPU",
+      "Monitor": true,
+      "PollingOnly": true,
+      "PollingDelay": 2000,
+      "PassiveDelay": 1000,
       "Type": "CPU",
       "ZoneName": "mtktscpu",
       "HotThreshold": [
@@ -18,6 +22,10 @@
     },
     {
       "Name": "GPU",
+      "Monitor": true,
+      "PollingOnly": true,
+      "PollingDelay": 2000,
+      "PassiveDelay": 1000,
       "Type": "GPU",
       "ZoneName": "mtktscpu",
       "HotThreshold": [
@@ -34,6 +42,10 @@
     },
     {
       "Name": "mtktsbattery",
+      "Monitor": true,
+      "PollingOnly": true,
+      "PollingDelay": 2000,
+      "PassiveDelay": 1000,
       "Type": "BATTERY",
       "HotThreshold": [
         "NaN",
@@ -49,6 +61,10 @@
     },
     {
       "Name": "mtktsAP",
+      "Monitor": true,
+      "PollingOnly": true,
+      "PollingDelay": 2000,
+      "PassiveDelay": 1000,
       "Type": "SKIN",
       "HotThreshold": [
         "NaN",
@@ -64,6 +80,10 @@
     },
     {
       "Name": "mtktsbtsmdpa",
+      "Monitor": true,
+      "PollingOnly": true,
+      "PollingDelay": 2000,
+      "PassiveDelay": 1000,
       "Type": "POWER_AMPLIFIER",
       "HotThreshold": [
         "NaN",
@@ -79,6 +99,10 @@
     },
     {
       "Name": "NPU",
+      "Monitor": true,
+      "PollingOnly": true,
+      "PollingDelay": 2000,
+      "PassiveDelay": 1000,
       "Type": "NPU",
       "ZoneName": "mtktscpu",
       "HotThreshold": [
