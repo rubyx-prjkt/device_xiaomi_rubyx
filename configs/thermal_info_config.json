@@ -2,6 +2,7 @@
   "Sensors": [
     {
       "Name": "CPU",
+      "LogLevel": 1,
       "Monitor": true,
       "PollingOnly": true,
       "PollingDelay": 2000,
@@ -22,6 +23,7 @@
     },
     {
       "Name": "GPU",
+      "LogLevel": 1,
       "Monitor": true,
       "PollingOnly": true,
       "PollingDelay": 2000,
@@ -42,6 +44,7 @@
     },
     {
       "Name": "mtktsbattery",
+      "LogLevel": 1,
       "Monitor": true,
       "PollingOnly": true,
       "PollingDelay": 2000,
@@ -61,6 +64,7 @@
     },
     {
       "Name": "mtktsAP",
+      "LogLevel": 1,
       "Monitor": true,
       "PollingOnly": true,
       "PollingDelay": 2000,
@@ -80,6 +84,7 @@
     },
     {
       "Name": "mtktsbtsmdpa",
+      "LogLevel": 1,
       "Monitor": true,
       "PollingOnly": true,
       "PollingDelay": 2000,
@@ -99,6 +104,7 @@
     },
     {
       "Name": "NPU",
+      "LogLevel": 1,
       "Monitor": true,
       "PollingOnly": true,
       "PollingDelay": 2000,
