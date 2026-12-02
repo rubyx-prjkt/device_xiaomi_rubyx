@@ -26,14 +26,6 @@ on init
     write /sys/block/sdb/queue/nr_requests 256
     write /sys/block/sdc/queue/nr_requests 256
 
-    # update cpus for cpuset cgroup
-    write /dev/cpuset/top-app/cpus 0-7
-    write /dev/cpuset/foreground/cpus 0-7
-    write /dev/cpuset/background/cpus 0-2
-    write /dev/cpuset/system-background/cpus 0-3
-    write /dev/cpuset/restricted/cpus 0-3
-    write /dev/cpuset/camera-daemon/cpus 0-7
-
     # Disable Kernel Logging
     write /proc/sys/kernel/printk_devkmsg off
 
@@ -79,6 +71,14 @@ on enable-low-power
     write /sys/module/ged/parameters/boost_amp 0
     write /sys/module/ged/parameters/deboost_reduce 0
     write /sys/module/ged/parameters/ged_smart_boost 1
+
+    # Runtime cpuset configuration
+    write /dev/cpuset/top-app/cpus 0-7
+    write /dev/cpuset/foreground/cpus 0-7
+    write /dev/cpuset/background/cpus 0-2
+    write /dev/cpuset/system-background/cpus 0-3
+    write /dev/cpuset/restricted/cpus 0-3
+    write /dev/cpuset/camera-daemon/cpus 0-7
 
     # Utilization Clamping
     # Tuning
