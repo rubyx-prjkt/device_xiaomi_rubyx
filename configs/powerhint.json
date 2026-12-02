@@ -491,7 +491,7 @@
       "UclampMin_Init": 150,
       "UclampMin_LoadUp": 250,
       "UclampMin_LoadReset": 250,
-      "UclampMin_High": 640,
+      "UclampMin_High": 768,
       "UclampMin_Low": 0,
       "ReportingRateLimitNs": 166666660,
       "TargetTimeFactor": 1.0,
@@ -503,7 +503,7 @@
       "HBoostSevereJankPidPu": 0.5,
       "HBoostSevereJankThreshold": 4,
       "HBoostUclampMinCeilingRange": [
-        640,
+        768,
         896
       ],
       "HBoostUclampMinFloorRange": [
@@ -535,7 +535,7 @@
       "UclampMin_Init": 200,
       "UclampMin_LoadUp": 250,
       "UclampMin_LoadReset": 200,
-      "UclampMin_High": 512,
+      "UclampMin_High": 640,
       "UclampMin_Low": 0,
       "ReportingRateLimitNs": 83333330,
       "TargetTimeFactor": 1.0,
