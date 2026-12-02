@@ -186,11 +186,12 @@
       "Name": "DRAMOppMin",
       "Path": "/proc/perfmgr/boost_ctrl/dram_ctrl/ddr",
       "Values": [
-        "1",
         "0",
+        "2",
+        "3",
         "-1"
       ],
-      "DefaultIndex": 1,
+      "DefaultIndex": 3,
       "ResetOnInit": true
     },
     {
@@ -290,7 +291,7 @@
       "PowerHint": "INTERACTION",
       "Node": "DRAMOppMin",
       "Duration": 0,
-      "Value": "0"
+      "Value": "2"
     },
     {
       "PowerHint": "INTERACTION",
@@ -314,7 +315,7 @@
       "PowerHint": "LAUNCH",
       "Node": "DRAMOppMin",
       "Duration": 2000,
-      "Value": "1"
+      "Value": "0"
     },
     {
       "PowerHint": "LAUNCH",
@@ -363,6 +364,12 @@
       "Node": "CPUBigClusterMinFreq",
       "Duration": 0,
       "Value": "2150000"
+    },
+    {
+      "PowerHint": "EXPENSIVE_RENDERING",
+      "Node": "DRAMOppMin",
+      "Duration": 0,
+      "Value": "2"
     },
     {
       "PowerHint": "EXPENSIVE_RENDERING",
