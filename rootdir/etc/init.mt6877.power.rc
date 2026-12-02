@@ -64,7 +64,6 @@ on enable-low-power
     write /sys/block/dm-2/queue/read_ahead_kb 128
     write /sys/block/dm-3/queue/read_ahead_kb 128
     write /sys/block/dm-4/queue/read_ahead_kb 128
-    write /sys/block/dm-5/queue/read_ahead_kb 128
 
     # Reclaim tuning
     write /proc/sys/vm/watermark_scale_factor 10
