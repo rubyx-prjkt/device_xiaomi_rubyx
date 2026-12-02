@@ -4,7 +4,15 @@
       "Name": "CPU",
       "Type": "CPU",
       "ZoneName": "mtktscpu",
-      "HotThreshold": ["NaN", "NaN", "NaN", 85, 90, 100, 117],
+      "HotThreshold": [
+        "NaN",
+        72,
+        80,
+        85,
+        92,
+        100,
+        115
+      ],
       "VrThreshold": "85.0",
       "Multiplier": 0.001
     },
@@ -12,28 +20,60 @@
       "Name": "GPU",
       "Type": "GPU",
       "ZoneName": "mtktscpu",
-      "HotThreshold": ["NaN", "NaN", "NaN", 85, 90, 100, 117],
+      "HotThreshold": [
+        "NaN",
+        72,
+        80,
+        85,
+        92,
+        100,
+        115
+      ],
       "VrThreshold": "85.0",
       "Multiplier": 0.001
     },
     {
       "Name": "mtktsbattery",
       "Type": "BATTERY",
-      "HotThreshold": ["NaN", "NaN", "NaN", 50, 55, 59, 60],
+      "HotThreshold": [
+        "NaN",
+        40,
+        44,
+        48,
+        53,
+        58,
+        60
+      ],
       "VrThreshold": "50.0",
       "Multiplier": 0.001
     },
     {
       "Name": "mtktsAP",
       "Type": "SKIN",
-      "HotThreshold": ["NaN", "NaN", "NaN", 55, 70, 80, 90],
+      "HotThreshold": [
+        "NaN",
+        46,
+        50,
+        55,
+        62,
+        70,
+        80
+      ],
       "VrThreshold": "55.0",
       "Multiplier": 0.001
     },
     {
       "Name": "mtktsbtsmdpa",
       "Type": "POWER_AMPLIFIER",
-      "HotThreshold": ["NaN", "NaN", "NaN", 68, 90, 100, 110],
+      "HotThreshold": [
+        "NaN",
+        "NaN",
+        "NaN",
+        68,
+        90,
+        100,
+        110
+      ],
       "VrThreshold": "NaN",
       "Multiplier": 0.001
     },
@@ -41,7 +81,15 @@
       "Name": "NPU",
       "Type": "NPU",
       "ZoneName": "mtktscpu",
-      "HotThreshold": ["NaN", "NaN", "NaN", 85, 90, 100, 117],
+      "HotThreshold": [
+        "NaN",
+        72,
+        80,
+        85,
+        92,
+        100,
+        115
+      ],
       "VrThreshold": "NaN",
       "Multiplier": 0.001
     }
