@@ -96,6 +96,14 @@
   ],
   "CoolingDevices": [
     {
+      "Name": "battery",
+      "Type": "BATTERY"
+    },
+    {
+      "Name": "mtk-cl-gpu",
+      "Type": "GPU"
+    },
+    {
       "Name": "mtktsbattery-sysrst",
       "Type": "BATTERY"
     },
