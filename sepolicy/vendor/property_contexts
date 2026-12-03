@@ -8,6 +8,8 @@ ro.vendor.mtk_cam_stereo_camera_support    u:object_r:vendor_camera_prop:s0
 
 # Charge
 persist.vendor.accelerate.charge u:object_r:vendor_batterysecret_prop:s0
+persist.vendor.battery.health    u:object_r:vendor_batterysecret_prop:s0
+persist.vendor.night.charge      u:object_r:vendor_batterysecret_prop:s0
 
 # Dolby
 vendor.audio.dolby.    u:object_r:vendor_audio_prop:s0
