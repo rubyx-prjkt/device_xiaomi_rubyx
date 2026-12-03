@@ -55,6 +55,11 @@ persist.vendor.mtk.aee.filter=0
 persist.vendor.mtk.aee.mode=4
 ro.vendor.aee.enforcing=no
 
+# Charging
+persist.vendor.accelerate.charge=true
+persist.vendor.battery.health=true
+persist.vendor.night.charge=true
+
 # Bluetooth
 bluetooth.hardware.power.operating_voltage_mv=3300
 persist.bluetooth.a2dp_offload.cap=sbc-aac
