@@ -1,5 +1,7 @@
 # Camera
 ro.product.mod_device=ruby_global
+import /system/etc/sku/${ro.boot.product.hardware.sku}_build.prop
+import /system/etc/sku/${ro.boot.product.hardware.sku}-${ro.boot.hwc}_build.prop
 
 # Display
 persist.sys.brightness.low.gamma=true
