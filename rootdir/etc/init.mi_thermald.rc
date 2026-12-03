@@ -4,9 +4,11 @@ on charger
 
 on boot
     wait /sys/class/power_supply/usb/type
+    chmod 0664 /data/vendor/thermal/thermal.dump
+    chmod 0664 /data/vendor/thermal/last_thermal.dump
     start mi_thermald
 
 service mi_thermald /system/vendor/bin/mi_thermald
     class main
     user root
-    group system
+    group system cameraserver
