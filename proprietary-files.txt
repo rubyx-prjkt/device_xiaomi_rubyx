@@ -101,7 +101,6 @@ vendor/etc/audio_param_m16/RingbackVol_AudioParam.xml
 vendor/etc/audio_param_m16/RingbackVol_ParamUnitDesc.xml
 vendor/etc/audio_param_m16/SmartPa_AudioParam.xml
 vendor/etc/audio_param_m16/SmartPa_ParamUnitDesc.xml
-vendor/etc/audio_param_m16/SoundEnhancement_AudioParam.xml
 vendor/etc/audio_param_m16/SoundEnhancement_ParamUnitDesc.xml
 vendor/etc/audio_param_m16/SpeechDMNR_AudioParam.xml
 vendor/etc/audio_param_m16/SpeechDMNR_ParamUnitDesc.xml
@@ -220,7 +219,6 @@ vendor/etc/audio_param_m16u/RingbackVol_AudioParam.xml
 vendor/etc/audio_param_m16u/RingbackVol_ParamUnitDesc.xml
 vendor/etc/audio_param_m16u/SmartPa_AudioParam.xml
 vendor/etc/audio_param_m16u/SmartPa_ParamUnitDesc.xml
-vendor/etc/audio_param_m16u/SoundEnhancement_AudioParam.xml
 vendor/etc/audio_param_m16u/SoundEnhancement_ParamUnitDesc.xml
 vendor/etc/audio_param_m16u/SpeechDMNR_AudioParam.xml
 vendor/etc/audio_param_m16u/SpeechDMNR_ParamUnitDesc.xml
