@@ -145,11 +145,9 @@ on property:sys.boot_completed=1
 
 on post-fs-data && property:ro.boot.boot_trace=1
     write /sys/devices/system/cpu/perf/enable 1
-    write /sys/kernel/tracing/events/perf_tracker/enable 1
 
 on property:persist.vendor.boot_trace=1
     write /sys/devices/system/cpu/perf/enable 1
-    write /sys/kernel/tracing/events/perf_tracker/enable 1
 
 on property:sys.boot_completed=1 && property:persist.vendor.boot_trace=1
     write /sys/devices/system/cpu/perf/enable 0
