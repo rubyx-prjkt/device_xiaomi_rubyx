@@ -1,0 +1,7 @@
+# Allow Dolby Vision codec2 (libgpu_aux.so) to use MediaTek MMS/MDP blitter
+hal_client_domain(mediacodec, hal_mtk_mms)
+
+# Allow Dolby Vision codec2 to query sensor service
+allow mediacodec fwk_sensor_hwservice:hwservice_manager find;
+
+dontaudit mediacodec default_prop:file r_file_perms;
