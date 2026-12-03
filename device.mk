@@ -388,7 +388,8 @@ PRODUCT_SHIPPING_API_LEVEL := 31
 
 # SKU properties
 PRODUCT_COPY_FILES += \
-    $(call find-copy-subdir-files,*,$(DEVICE_PATH)/configs/sku/,$(TARGET_COPY_OUT_ODM)/etc)
+    $(call find-copy-subdir-files,*,$(DEVICE_PATH)/configs/sku/,$(TARGET_COPY_OUT_ODM)/etc) \
+    $(call find-copy-subdir-files,*,$(DEVICE_PATH)/configs/sku_system/,$(TARGET_COPY_OUT_SYSTEM)/etc/sku)
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
