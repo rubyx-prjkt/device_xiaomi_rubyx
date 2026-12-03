@@ -1,0 +1,3 @@
+hal_client_domain(mediacodec, hal_mtk_mms)
+allow mediacodec fwk_sensor_hwservice:hwservice_manager find;
+dontaudit mediacodec default_prop:file r_file_perms;
