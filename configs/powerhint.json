@@ -323,6 +323,18 @@
       "Value": "30"
     },
     {
+      "PowerHint": "INTERACTION",
+      "Node": "GPUDVFSPeriod",
+      "Duration": 0,
+      "Value": "50"
+    },
+    {
+      "PowerHint": "INTERACTION",
+      "Node": "MaliJSSchedPeriod",
+      "Duration": 0,
+      "Value": "50"
+    },
+    {
       "PowerHint": "LAUNCH",
       "Node": "CPULittleClusterMinFreq",
       "Duration": 1800,
