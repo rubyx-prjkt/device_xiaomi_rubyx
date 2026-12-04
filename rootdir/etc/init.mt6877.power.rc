@@ -60,6 +60,7 @@ on enable-low-power
     # Reclaim tuning
     write /proc/sys/vm/watermark_scale_factor 100
     write /proc/sys/vm/vfs_cache_pressure 100
+    write /sys/kernel/mm/lru_gen/min_ttl_ms 1000
 
     # GED tuning
     write /sys/kernel/ged/hal/dvfs_margin_value 130
