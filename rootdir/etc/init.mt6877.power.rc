@@ -147,6 +147,9 @@ on enable-low-power
 on property:sys.boot_completed=1
     trigger enable-low-power
 
+on property:persist.sys.ax_mem.swappiness=100
+    write /proc/sys/vm/swappiness 60
+
 on post-fs-data && property:ro.boot.boot_trace=1
     write /sys/devices/system/cpu/perf/enable 1
 
