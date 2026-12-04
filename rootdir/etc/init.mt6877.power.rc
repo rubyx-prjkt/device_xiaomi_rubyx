@@ -58,8 +58,10 @@ on enable-low-power
     write /sys/block/dm-4/queue/read_ahead_kb 128
 
     # Reclaim tuning
-    write /proc/sys/vm/watermark_scale_factor 10
+    write /proc/sys/vm/swappiness 60
+    write /proc/sys/vm/watermark_scale_factor 50
     write /proc/sys/vm/vfs_cache_pressure 100
+    write /sys/kernel/mm/lru_gen/min_ttl_ms 1000
 
     # GED tuning
     write /sys/kernel/ged/hal/dvfs_margin_value 130
