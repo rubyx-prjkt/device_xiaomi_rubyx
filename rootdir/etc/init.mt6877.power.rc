@@ -96,6 +96,9 @@ on enable-low-power
     write /dev/cpuctl/system/cpu.shares 20480
 
     # Configure clamps for standard task groups.
+    # restricted (hosts SystemUI/Launcher on Axion)
+    write /dev/cpuctl/restricted/cpu.uclamp.latency_sensitive 1
+
     # system-background
     write /dev/cpuctl/system-background/cpu.uclamp.latency_sensitive 0
     write /dev/cpuctl/system-background/cpu.uclamp.max 40
