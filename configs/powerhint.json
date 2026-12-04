@@ -473,6 +473,48 @@
       "Value": "1"
     },
     {
+      "PowerHint": "INTERACTIVE",
+      "Node": "CPULittleClusterMinFreq",
+      "Duration": 1500,
+      "Value": "1600000"
+    },
+    {
+      "PowerHint": "INTERACTIVE",
+      "Node": "CPUBigClusterMinFreq",
+      "Duration": 1500,
+      "Value": "2000000"
+    },
+    {
+      "PowerHint": "INTERACTIVE",
+      "Node": "DRAMOppMin",
+      "Duration": 1500,
+      "Value": "2"
+    },
+    {
+      "PowerHint": "INTERACTIVE",
+      "Node": "TAUclampMin",
+      "Duration": 1500,
+      "Value": "60"
+    },
+    {
+      "PowerHint": "INTERACTIVE",
+      "Node": "FGUclampMin",
+      "Duration": 1500,
+      "Value": "40"
+    },
+    {
+      "PowerHint": "INTERACTIVE",
+      "Node": "GPUDVFSPeriod",
+      "Duration": 1500,
+      "Value": "50"
+    },
+    {
+      "PowerHint": "INTERACTIVE",
+      "Node": "MaliJSSchedPeriod",
+      "Duration": 1500,
+      "Value": "50"
+    },
+    {
       "PowerHint": "DISPLAY_INACTIVE",
       "Node": "DRAMOppMin",
       "Duration": 0,
