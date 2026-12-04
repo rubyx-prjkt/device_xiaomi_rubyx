@@ -58,7 +58,7 @@ on enable-low-power
     write /sys/block/dm-4/queue/read_ahead_kb 128
 
     # Reclaim tuning
-    write /proc/sys/vm/watermark_scale_factor 10
+    write /proc/sys/vm/watermark_scale_factor 100
     write /proc/sys/vm/vfs_cache_pressure 100
 
     # GED tuning

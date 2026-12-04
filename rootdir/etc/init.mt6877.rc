@@ -841,8 +841,8 @@ on boot
     chmod 0664 /proc/cpufreq/cpufreq_cci_mode
 
     # Adjust watermark level
-    write /proc/sys/vm/watermark_scale_factor 10
-    
+    write /proc/sys/vm/watermark_scale_factor 100
+
     # memory reserve tuning
     write /proc/sys/vm/vfs_cache_pressure 100
     write /proc/sys/vm/min_free_kbytes 16384
