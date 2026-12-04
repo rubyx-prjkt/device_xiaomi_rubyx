@@ -79,7 +79,7 @@ on enable-low-power
     write /dev/cpuset/foreground/cpus 0-7
     write /dev/cpuset/background/cpus 0-2
     write /dev/cpuset/system-background/cpus 0-3
-    write /dev/cpuset/restricted/cpus 0-3
+    write /dev/cpuset/restricted/cpus 0-7
     write /dev/cpuset/camera-daemon/cpus 0-7
 
     # Utilization Clamping
@@ -97,6 +97,10 @@ on enable-low-power
     write /dev/cpuctl/system/cpu.shares 20480
 
     # Configure clamps for standard task groups.
+    # restricted
+    write /dev/cpuctl/restricted/cpu.uclamp.latency_sensitive 1
+    write /dev/cpuctl/restricted/cpu.shares 20480
+
     # system-background
     write /dev/cpuctl/system-background/cpu.uclamp.latency_sensitive 0
     write /dev/cpuctl/system-background/cpu.uclamp.max 40
