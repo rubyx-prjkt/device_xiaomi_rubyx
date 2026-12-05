@@ -68,8 +68,6 @@ on enable-low-power
     write /sys/kernel/ged/hal/timer_base_dvfs_margin 798
     write /sys/kernel/ged/hal/loading_base_dvfs_step 4
     write /sys/kernel/ged/hal/custom_upbound_gpu_freq 0
-    write /sys/kernel/ged/hal/custom_boost_gpu_freq 0
-    write /sys/module/ged/parameters/gpu_cust_boost_freq 0
     write /sys/module/ged/parameters/boost_amp 0
     write /sys/module/ged/parameters/deboost_reduce 0
     write /sys/module/ged/parameters/ged_smart_boost 1
