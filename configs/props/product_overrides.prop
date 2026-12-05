@@ -1,0 +1,2 @@
+# Device-specific product overrides (imported after common defaults)
+ro.surface_flinger.uclamp.min=280

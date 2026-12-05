@@ -92,7 +92,8 @@ PRODUCT_CHARACTERISTICS := nosdcard
 # Cgroup
 PRODUCT_COPY_FILES += \
     system/core/libprocessgroup/profiles/cgroups.json:$(TARGET_COPY_OUT_VENDOR)/etc/cgroups.json \
-    $(LOCAL_PATH)/configs/task_profiles.json:$(TARGET_COPY_OUT_VENDOR)/etc/task_profiles.json
+    $(LOCAL_PATH)/configs/task_profiles.json:$(TARGET_COPY_OUT_VENDOR)/etc/task_profiles.json \
+    $(DEVICE_PATH)/configs/props/product_overrides.prop:$(TARGET_COPY_OUT_PRODUCT)/etc/rubyx_overrides.prop
 
 # ConsumerIr
 PRODUCT_PACKAGES += \

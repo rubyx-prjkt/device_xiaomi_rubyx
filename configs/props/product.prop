@@ -34,3 +34,6 @@ pm.dexopt.first-boot=verify
 
 # Wifi
 wifi.supplicant_scan_interval=120
+
+# SurfaceFlinger override (after common defaults)
+import /product/etc/rubyx_overrides.prop
