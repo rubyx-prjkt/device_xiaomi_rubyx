@@ -1,1 +1,3 @@
 dontaudit vtservice vendor_default_prop:file r_file_perms;
+dontaudit vtservice media_quality_service:service_manager find;
+dontaudit vtservice package_native_service:service_manager find;
