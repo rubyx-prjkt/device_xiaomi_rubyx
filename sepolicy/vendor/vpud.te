@@ -5,3 +5,4 @@ allow vpud_native mediacodec:fd use;
 allow vpud_native cameraserver:fd use;
 allow vpud_native surfaceflinger:fd use;
 allow vpud_native hal_graphics_allocator:fd use;
+dontaudit vpud_native default_prop:file r_file_perms;
