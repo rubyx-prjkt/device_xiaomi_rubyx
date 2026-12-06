@@ -434,6 +434,13 @@
             "Controller": "cpuset",
             "Path": "restricted"
           }
+        },
+        {
+          "Name": "JoinCgroup",
+          "Params": {
+            "Controller": "cpu",
+            "Path": "restricted"
+          }
         }
       ]
     },
