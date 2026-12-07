@@ -313,4 +313,8 @@ void _ZN7android11BufferQueue17createBufferQueueEPNS_2spINS_22IGraphicBufferProd
     *outConsumer = (realConsumer != nullptr) ? new LegacyBufferQueueConsumer(realConsumer) : nullptr;
 }
 
+void _ZN7android7SurfaceC1ERKNS_2spINS_22IGraphicBufferProducerEEEbRKNS1_INS_7IBinderEEE(
+        void* /* this_ptr */, const void* /* surface */, bool /* controlledByApp */,
+        const void* /* surfaceControlHandle */) {}
+
 }
