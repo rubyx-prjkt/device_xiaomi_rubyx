@@ -51,6 +51,13 @@ PRODUCT_ALWAYS_PREOPT_EXTRACTED_APK := true
 # Kernel
 PRODUCT_ENABLE_UFFD_GC := true
 
+# Prune unused QCOM HALs that use LineageOS export_cflags Soong extension
+PRODUCT_SOURCE_ROOT_DIRS += \
+    -hardware/qcom-caf \
+    -hardware/qcom/sm7250 \
+    -hardware/qcom/sm8150 \
+    -vendor/qcom/opensource
+
 # Audio
 TARGET_EXCLUDES_AUDIOFX := true
 
