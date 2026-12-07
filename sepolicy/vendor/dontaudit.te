@@ -2,3 +2,5 @@ dontaudit mtk_hal_camera default_prop:file r_file_perms;
 dontaudit mnld default_prop:file r_file_perms;
 dontaudit untrusted_app ashmem_device:chr_file open;
 dontaudit vendor_init vendor_userdir_file:dir write;
+dontaudit rild default_prop:file r_file_perms;
+dontaudit audioserver vendor_default_prop:file r_file_perms;
