@@ -49,6 +49,12 @@ blob_fixups: blob_fixups_user_type = {
         
     'vendor/etc/init/android.hardware.neuralnetworks@1.3-service-mtk-neuron.rc': blob_fixup()
         .regex_replace('start', 'enable'),
+
+    'vendor/etc/init/init.cccimdinit.rc': blob_fixup()
+        .regex_replace(
+            r'(service ccci3_mdinit /vendor/bin/ccci_mdinit 2\n)',
+            r'\1    disabled\n',
+        ),
         
     ('vendor/firmware/txpowerctrl_gl.cfg',
      'vendor/firmware/txpowerctrl_gl_u.cfg',
