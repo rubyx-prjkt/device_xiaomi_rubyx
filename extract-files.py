@@ -120,7 +120,8 @@ blob_fixups: blob_fixups_user_type = {
      'vendor/lib64/libcodec2_mtk_venc.so'): blob_fixup()
         .remove_needed('libcodec2_vpp_dolby_plugin.so'),
 
-    'vendor/lib64/libmialgoengine.so': blob_fixup()
+    ('vendor/lib64/libgpu_aux.so',
+     'vendor/lib64/libmialgoengine.so'): blob_fixup()
         .replace_needed('libutils.so', 'libutils_mtk.so'),
 
     'system_ext/lib64/libmtk_vt_service.so': blob_fixup()
