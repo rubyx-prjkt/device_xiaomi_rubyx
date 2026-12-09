@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 Casanova.
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+
+    <!-- Performance profiles -->
+    <bool name="config_profiles_supported">true</bool>
+    <string name="config_sconfig_node" translatable="false">/sys/class/thermal/thermal_message/sconfig</string>
+    <string-array name="config_sconfig_modes" translatable="false">
+        <item>default:0</item>
+        <item>benchmark:10</item>
+        <item>browser:11</item>
+        <item>camera:12</item>
+        <item>dialer:8</item>
+        <item>gaming:9</item>
+        <item>navigation:19</item>
+        <item>streaming:14</item>
+        <item>video:21</item>
+    </string-array>
+
+    <!-- Advanced tuning -->
+    <bool name="config_tuning_supported">true</bool>
+    <string name="config_gpu_ceiling_node" translatable="false">/sys/kernel/ged/hal/custom_upbound_gpu_freq</string>
+    <integer-array name="config_gpu_freqs_khz" translatable="false">
+        <item>950000</item>
+        <item>938000</item>
+        <item>926000</item>
+        <item>914000</item>
+        <item>902000</item>
+        <item>890000</item>
+        <item>876000</item>
+        <item>862000</item>
+        <item>848000</item>
+        <item>835000</item>
+        <item>821000</item>
+        <item>807000</item>
+        <item>793000</item>
+        <item>780000</item>
+        <item>766000</item>
+        <item>752000</item>
+        <item>738000</item>
+        <item>725000</item>
+        <item>711000</item>
+        <item>697000</item>
+        <item>683000</item>
+        <item>670000</item>
+        <item>652000</item>
+        <item>634000</item>
+        <item>616000</item>
+        <item>598000</item>
+        <item>580000</item>
+        <item>563000</item>
+        <item>545000</item>
+        <item>527000</item>
+        <item>509000</item>
+        <item>491000</item>
+        <item>474000</item>
+        <item>456000</item>
+        <item>438000</item>
+        <item>420000</item>
+        <item>402000</item>
+        <item>385000</item>
+    </integer-array>
+
+    <!-- Game touch -->
+    <bool name="config_game_touch_supported">true</bool>
+    <string name="config_touch_device" translatable="false">/dev/xiaomi-touch</string>
+
+    <!-- Storage tunables -->
+    <bool name="config_tunables_supported">true</bool>
+    <string-array name="config_io_queue_dirs" translatable="false">
+        <item>/sys/block/sda/queue</item>
+        <item>/sys/block/sdb/queue</item>
+        <item>/sys/block/sdc/queue</item>
+    </string-array>
+
+    <!-- Performance overlay -->
+    <bool name="config_overlay_supported">true</bool>
+    <string name="config_overlay_fps_node" translatable="false">/sys/kernel/ged/hal/ged_kpi</string>
+    <string name="config_overlay_gpu_util_node" translatable="false">/sys/kernel/ged/hal/gpu_utilization</string>
+    <string name="config_overlay_gpu_freq_node" translatable="false">/sys/kernel/ged/hal/current_freqency</string>
+    <string name="config_overlay_cpu_temp_type" translatable="false">mtktscpu</string>
+    <string-array name="config_overlay_cpu_policies" translatable="false">
+        <item>/sys/devices/system/cpu/cpufreq/policy0</item>
+        <item>/sys/devices/system/cpu/cpufreq/policy6</item>
+    </string-array>
+</resources>
