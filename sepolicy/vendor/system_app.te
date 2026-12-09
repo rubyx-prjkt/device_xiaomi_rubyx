@@ -1,3 +1,20 @@
 # Allow thermal profiles option to access files
 allow system_app sysfs_therm:file { rw_file_perms };
 allow system_app sysfs_therm:dir { r_dir_perms };
+
+# Rubyx Parts
+# Game touch
+allow system_app vendor_touchfeature_device:chr_file rw_file_perms;
+
+# Advanced tuning
+allow system_app sysfs_devices_system_cpu:dir search;
+allow system_app sysfs_devices_system_cpu:file rw_file_perms;
+allow system_app sysfs_ged:dir search;
+allow system_app sysfs_ged:file rw_file_perms;
+
+# Storage tuning
+allow system_app sysfs_devices_block:dir search;
+allow system_app sysfs_devices_block:file rw_file_perms;
+
+# Performance overlay
+allow system_app proc_stat:file r_file_perms;

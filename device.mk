@@ -278,12 +278,17 @@ PRODUCT_PACKAGES += \
     SystemUIOverlayRuby \
     TetheringResOverlayRuby \
     NfcResOverlayRuby \
+    RubyxPartsOverlayRuby \
     WifiResOverlayRuby
 
 DEVICE_PACKAGE_OVERLAYS += \
     $(DEVICE_PATH)/overlay-lineage
 
 PRODUCT_ENFORCE_RRO_TARGETS := *
+
+# Parts
+PRODUCT_PACKAGES += \
+    RubyxParts
 
 # Permissions
 PRODUCT_COPY_FILES += \
