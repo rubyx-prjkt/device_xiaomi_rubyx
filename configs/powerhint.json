@@ -307,49 +307,43 @@
       "PowerHint": "INTERACTION",
       "Node": "CPULittleClusterMinFreq",
       "Duration": 0,
-      "Value": "1503000"
+      "Value": "1053000"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "CPUBigClusterMinFreq",
       "Duration": 0,
-      "Value": "2150000"
-    },
-    {
-      "PowerHint": "INTERACTION",
-      "Node": "CCIMode",
-      "Duration": 0,
-      "Value": "1"
+      "Value": "1430000"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "TAUclampMin",
       "Duration": 0,
-      "Value": "80"
+      "Value": "20"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "RestrictedUclampMin",
       "Duration": 0,
-      "Value": "80"
+      "Value": "20"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "FGUclampMin",
       "Duration": 0,
-      "Value": "60"
+      "Value": "20"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "DRAMOppMin",
       "Duration": 0,
-      "Value": "1"
+      "Value": "2"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "GPUCustomBoostFreq",
       "Duration": 0,
-      "Value": "4"
+      "Value": "16"
     },
     {
       "PowerHint": "INTERACTION",
