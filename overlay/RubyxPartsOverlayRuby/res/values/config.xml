@@ -20,9 +20,19 @@
         <item>video:21</item>
     </string-array>
 
-    <!-- Advanced tuning -->
-    <bool name="config_tuning_supported">true</bool>
+    <!-- CPU -->
+    <string-array name="config_cpu_policies" translatable="false">
+        <item>/sys/devices/system/cpu/cpufreq/policy0</item>
+        <item>/sys/devices/system/cpu/cpufreq/policy6</item>
+    </string-array>
+    <string-array name="config_cpu_cluster_names" translatable="false">
+        <item>Efficiency</item>
+        <item>Performance</item>
+    </string-array>
+
+    <!-- GPU -->
     <string name="config_gpu_ceiling_node" translatable="false">/sys/kernel/ged/hal/custom_upbound_gpu_freq</string>
+    <string name="config_gpu_floor_node" translatable="false">/sys/kernel/ged/hal/user_floor_gpu_freq</string>
     <integer-array name="config_gpu_freqs_khz" translatable="false">
         <item>950000</item>
         <item>938000</item>
@@ -64,12 +74,15 @@
         <item>385000</item>
     </integer-array>
 
+    <!-- Advanced tuning -->
+    <bool name="config_tuning_supported">true</bool>
+
     <!-- Game touch -->
     <bool name="config_game_touch_supported">true</bool>
     <string name="config_touch_device" translatable="false">/dev/xiaomi-touch</string>
 
-    <!-- Storage tunables -->
-    <bool name="config_tunables_supported">true</bool>
+    <!-- Kernel tuning -->
+    <bool name="config_kernel_tuning_supported">true</bool>
     <string-array name="config_io_queue_dirs" translatable="false">
         <item>/sys/block/sda/queue</item>
         <item>/sys/block/sdb/queue</item>
@@ -82,8 +95,4 @@
     <string name="config_overlay_gpu_util_node" translatable="false">/sys/kernel/ged/hal/gpu_utilization</string>
     <string name="config_overlay_gpu_freq_node" translatable="false">/sys/kernel/ged/hal/current_freqency</string>
     <string name="config_overlay_cpu_temp_type" translatable="false">mtktscpu</string>
-    <string-array name="config_overlay_cpu_policies" translatable="false">
-        <item>/sys/devices/system/cpu/cpufreq/policy0</item>
-        <item>/sys/devices/system/cpu/cpufreq/policy6</item>
-    </string-array>
 </resources>
