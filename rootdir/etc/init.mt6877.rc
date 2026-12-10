@@ -589,13 +589,23 @@ on boot
     chmod 0444 /sys/kernel/ged/hal/gpu_utilization
     chmod 0444 /sys/kernel/ged/hal/current_freqency
 
-    # Rubyx Parts: storage tuning
+    # Rubyx Parts: CPU and GPU limits
+    chown system system /sys/devices/system/cpu/cpufreq/policy0/user_min_freq
+    chown system system /sys/devices/system/cpu/cpufreq/policy0/user_max_freq
+    chown system system /sys/devices/system/cpu/cpufreq/policy6/user_min_freq
+    chown system system /sys/devices/system/cpu/cpufreq/policy6/user_max_freq
+    chown system system /sys/kernel/ged/hal/user_floor_gpu_freq
+
+    # Rubyx Parts: kernel tuning
     chown system system /sys/block/sda/queue/scheduler
     chown system system /sys/block/sda/queue/read_ahead_kb
+    chown system system /sys/block/sda/queue/iostats
     chown system system /sys/block/sdb/queue/scheduler
     chown system system /sys/block/sdb/queue/read_ahead_kb
+    chown system system /sys/block/sdb/queue/iostats
     chown system system /sys/block/sdc/queue/scheduler
     chown system system /sys/block/sdc/queue/read_ahead_kb
+    chown system system /sys/block/sdc/queue/iostats
 
     chmod 0664 /sys/class/leds/lcd-backlight/brightness
     chown system system /sys/class/leds/lcd-backlight/brightness
