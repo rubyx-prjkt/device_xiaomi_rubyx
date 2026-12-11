@@ -84,9 +84,9 @@
     <!-- Kernel tuning -->
     <bool name="config_kernel_tuning_supported">true</bool>
     <string-array name="config_io_queue_dirs" translatable="false">
+        <item>/sys/block/sdc/queue</item>
         <item>/sys/block/sda/queue</item>
         <item>/sys/block/sdb/queue</item>
-        <item>/sys/block/sdc/queue</item>
     </string-array>
 
     <!-- Performance overlay -->
