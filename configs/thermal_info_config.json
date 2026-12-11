@@ -99,11 +99,11 @@
       "Type": "SKIN",
       "HotThreshold": [
         "NaN",
-        46,
         50,
         55,
-        62,
-        70,
+        60,
+        66,
+        72,
         80
       ],
       "HotHysteresis": [
@@ -115,7 +115,7 @@
         1.0,
         1.0
       ],
-      "VrThreshold": "55.0",
+      "VrThreshold": "60.0",
       "Multiplier": 0.001
     },
     {
