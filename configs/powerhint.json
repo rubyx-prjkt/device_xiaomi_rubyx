@@ -425,36 +425,6 @@
     },
     {
       "PowerHint": "EXPENSIVE_RENDERING",
-      "Node": "CPULittleClusterMinFreq",
-      "Duration": 0,
-      "Value": "980000"
-    },
-    {
-      "PowerHint": "EXPENSIVE_RENDERING",
-      "Node": "CPUBigClusterMinFreq",
-      "Duration": 0,
-      "Value": "1140000"
-    },
-    {
-      "PowerHint": "EXPENSIVE_RENDERING",
-      "Node": "TAUclampMin",
-      "Duration": 0,
-      "Value": "40"
-    },
-    {
-      "PowerHint": "EXPENSIVE_RENDERING",
-      "Node": "RestrictedUclampMin",
-      "Duration": 0,
-      "Value": "40"
-    },
-    {
-      "PowerHint": "EXPENSIVE_RENDERING",
-      "Node": "FGUclampMin",
-      "Duration": 0,
-      "Value": "40"
-    },
-    {
-      "PowerHint": "EXPENSIVE_RENDERING",
       "Node": "GPUCustomBoostFreq",
       "Duration": 0,
       "Value": "8"
@@ -480,32 +450,32 @@
     {
       "PowerHint": "DISPLAY_UPDATE_IMMINENT",
       "Node": "DRAMOppMin",
-      "Duration": 180,
-      "Value": "1"
+      "Duration": 80,
+      "Value": "2"
     },
     {
       "PowerHint": "DISPLAY_UPDATE_IMMINENT",
       "Node": "GPUCustomBoostFreq",
-      "Duration": 180,
-      "Value": "8"
+      "Duration": 80,
+      "Value": "16"
     },
     {
       "PowerHint": "DISPLAY_UPDATE_IMMINENT",
       "Node": "TAUclampMin",
-      "Duration": 180,
-      "Value": "60"
+      "Duration": 80,
+      "Value": "20"
     },
     {
       "PowerHint": "DISPLAY_UPDATE_IMMINENT",
       "Node": "RestrictedUclampMin",
-      "Duration": 180,
-      "Value": "60"
+      "Duration": 80,
+      "Value": "20"
     },
     {
       "PowerHint": "DISPLAY_UPDATE_IMMINENT",
       "Node": "FGUclampMin",
-      "Duration": 180,
-      "Value": "40"
+      "Duration": 80,
+      "Value": "20"
     },
     {
       "PowerHint": "SUSTAINED_PERFORMANCE",
