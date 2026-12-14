@@ -95,4 +95,15 @@
     <string name="config_overlay_gpu_util_node" translatable="false">/sys/kernel/ged/hal/gpu_utilization</string>
     <string name="config_overlay_gpu_freq_node" translatable="false">/sys/kernel/ged/hal/current_freqency</string>
     <string name="config_overlay_cpu_temp_type" translatable="false">mtktscpu</string>
+
+    <!-- Display (HBM) -->
+    <bool name="config_hbm_supported">true</bool>
+    <string name="config_hbm_node" translatable="false">/sys/class/mi_display/disp-DSI-0/disp_param</string>
+    <string name="config_hbm_enable_value" translatable="false">1 1</string>
+    <string name="config_hbm_disable_value" translatable="false">1 0</string>
+
+    <!-- Charging current limit -->
+    <bool name="config_charge_limit_supported">true</bool>
+    <string name="config_charge_current_node" translatable="false">/sys/class/power_supply/battery/constant_charge_current</string>
+    <integer name="config_charge_max_ua">12400000</integer>
 </resources>
