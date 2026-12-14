@@ -1,6 +1,7 @@
 # Display
 genfscon sysfs /devices/platform/14000000.dispsys_config/idle_state                                u:object_r:vendor_sysfs_display:s0
 genfscon sysfs /devices/virtual/mi_display/disp_feature/disp-DSI-0/panel_info                      u:object_r:vendor_sysfs_display:s0
+genfscon sysfs /devices/virtual/mi_display/disp_feature/disp-DSI-0/disp_param                      u:object_r:vendor_sysfs_display:s0
 
 # DMA-BUF
 genfscon dmabuf / u:object_r:vendor_dmabuf:s0
@@ -19,6 +20,7 @@ genfscon sysfs /devices/platform/extcon_usb/extcon/extcon0/cable.1/name         
 # Health
 genfscon sysfs /devices/platform/mt_charger/power_supply/ac                                        u:object_r:sysfs_batteryinfo:s0
 genfscon sysfs /devices/platform/battery/power_supply/battery                                      u:object_r:sysfs_batteryinfo:s0
+genfscon sysfs /devices/platform/battery/power_supply/battery/constant_charge_current                u:object_r:vendor_sysfs_charge_current:s0
 genfscon sysfs /devices/platform/mt_charger/power_supply/usb                                       u:object_r:sysfs_batteryinfo:s0
 genfscon sysfs /devices/platform/11d00000.i2c5/i2c-5/5-0034/mt6360_pmu_chg.2.auto/power_supply/bbc u:object_r:sysfs_batteryinfo:s0
 genfscon sysfs /devices/platform/11d01000.i2c7/i2c-7/7-0066/power_supply/cp_master                 u:object_r:sysfs_batteryinfo:s0

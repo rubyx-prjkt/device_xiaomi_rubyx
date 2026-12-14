@@ -18,3 +18,8 @@ allow system_app sysfs_devices_block:file rw_file_perms;
 
 # Performance overlay
 allow system_app proc_stat:file r_file_perms;
+
+# Display (HBM) & Charging
+allow system_app vendor_sysfs_display:dir search;
+allow system_app vendor_sysfs_display:file rw_file_perms;
+allow system_app vendor_sysfs_charge_current:file rw_file_perms;

@@ -17,3 +17,6 @@ type vendor_sysfs_fingerprint, fs_type, sysfs_type;
 
 # GPU
 type vendor_sysfs_gpu, fs_type, sysfs_type;
+
+# Battery charging current
+type vendor_sysfs_charge_current, fs_type, sysfs_type;
