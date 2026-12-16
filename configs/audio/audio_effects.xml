@@ -88,6 +88,24 @@
         <!--DOLBY END-->
     </effects>
 
+    <postprocess>
+        <stream type="music">
+            <apply effect="dlb_music_listener"/>
+        </stream>
+        <stream type="ring">
+            <apply effect="dlb_ring_listener"/>
+        </stream>
+        <stream type="alarm">
+            <apply effect="dlb_alarm_listener"/>
+        </stream>
+        <stream type="system">
+            <apply effect="dlb_system_listener"/>
+        </stream>
+        <stream type="notification">
+            <apply effect="dlb_notification_listener"/>
+        </stream>
+    </postprocess>
+
     <!-- Audio pre processor configurations.
          The pre processor configuration is described in a "preprocess" element and consists in a
          list of elements each describing pre processor settings for a given use case or "stream".
@@ -97,20 +115,11 @@
          Each "stream" element contains a list of "apply" elements indicating one effect to apply.
          The effect to apply is designated by its name in the "effects" elements.
     -->
-        <preprocess>
-            <stream type="voice_communication">
-                <apply effect="aec"/>
-                <apply effect="ns"/>
-                <apply effect="agc"/>
-            </stream>
-        </preprocess>
-
-    <!-- Audio post processor configurations.
-         The post processor configuration is described in a "postprocess" element and consists in a
-         list of elements each describing post processor settings for a given use case or "stream".
-         Each stream element has a "type" attribute corresponding to the stream type used.
-         Valid types are:
-              "music", "ring", "alarm", "notification", "voice_call"
-         Each "stream" element contains a list of "apply" elements indicating one effect to apply.
-         The effect to apply is designated by its name in the "effects" elements. !-->
+    <preprocess>
+        <stream type="voice_communication">
+            <apply effect="aec"/>
+            <apply effect="ns"/>
+            <apply effect="agc"/>
+        </stream>
+    </preprocess>
 </audio_effects_conf>
