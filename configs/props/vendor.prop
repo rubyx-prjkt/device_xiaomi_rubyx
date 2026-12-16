@@ -1,8 +1,6 @@
 # Audio
 aaudio.mmap_exclusive_policy=0
 aaudio.mmap_policy=0
-audio.offload.min.duration.secs=10
-audio.offload.video=true
 persist.vendor.audio.power.save.setting=253
 ro.audio.monitorRotation=true
 ro.config.media_vol_default=10
@@ -22,7 +20,7 @@ ro.vendor.audio.bluetooth.support.misound=false
 ro.vendor.audio.device.dbcom=dolby_common
 ro.vendor.audio.game.effect=true
 ro.vendor.audio.hifi=false
-ro.vendor.audio.ring.filter=true
+ro.vendor.audio.ring.filter=false
 ro.vendor.audio.scenario.support=true
 ro.vendor.audio.sfx.earadj=true
 ro.vendor.audio.sfx.scenario=true
