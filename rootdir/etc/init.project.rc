@@ -101,13 +101,3 @@ on boot
     # for mibokeh use
     mkdir /data/vendor/camera/mibokeh 0776 system camera
 
-    # ufscld function permission
-    chown root system /sys/devices/platform/11270000.ufshci/ufscld/auto_hibern8_enable
-    chown root system /sys/devices/platform/11270000.ufshci/ufscld/block_suspend
-    chown root system /sys/devices/platform/11270000.ufshci/ufscld/cld_opration_status
-    chown root system /sys/devices/platform/11270000.ufshci/ufscld/debug
-    chown root system /sys/devices/platform/11270000.ufshci/ufscld/frag_level
-    chown root system /sys/devices/platform/11270000.ufshci/ufscld/trigger
-    chown root system /sys/devices/platform/11270000.ufshci/ufscld/trigger_interval
-    chmod 664 /sys/devices/platform/11270000.ufshci/ufscld/trigger
-
