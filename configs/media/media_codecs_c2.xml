@@ -55,41 +55,23 @@
             <Limit name="concurrent-instances" max="1" />
             <Limit name="performance-point-1920x1088" value="30" />
         </MediaCodec>
-        <MediaCodec name="c2.mtk.hevc.decoder" >
+        <MediaCodec name="c2.mtk.hevc.decoder" type="video/hevc" >
             <Alias name="OMX.MTK.VIDEO.DECODER.HEVC" />
-            <Type name="video/hevc" >
-                <Limit name="size" min="16x16" max="4096x2176" />
-                <Feature name="adaptive-playback"/>
-                <Feature name="can-swap-width-height" value="1" />
-                <Limit name="concurrent-instances" max="32" />
-                <Limit name="performance-point-3840x2160" value="30" />
-            </Type>
-            <Type name="video/dolby-vision" >
-                <Limit name="size" min="16x16" max="4096x2176" />
-                <Feature name="adaptive-playback"/>
-                <Feature name="can-swap-width-height" value="1" />
-                <Limit name="concurrent-instances" max="32" />
-                <Limit name="performance-point-3840x2160" value="30" />
-            </Type>
+            <Limit name="size" min="16x16" max="4096x2176" />
+            <Feature name="adaptive-playback"/>
+            <Feature name="can-swap-width-height" value="1" />
+            <Limit name="concurrent-instances" max="32" />
+            <Limit name="performance-point-3840x2160" value="30" />
         </MediaCodec>
-        <MediaCodec name="c2.mtk.hevc.decoder.secure" >
+        <MediaCodec name="c2.mtk.hevc.decoder.secure" type="video/hevc" >
             <Alias name="OMX.MTK.VIDEO.DECODER.HEVC.secure" />
-            <Type name="video/hevc" >
-                <Limit name="size" min="16x16" max="1920x1088" />
-                <Feature name="secure-playback" required="true" />
-                <Feature name="adaptive-playback"/>
-                <Feature name="can-swap-width-height" value="1" />
-                <Limit name="concurrent-instances" max="1" />
-                <Limit name="performance-point-1920x1088" value="30" />
-            </Type>
-            <Type name="video/dolby-vision" >
-                <Limit name="size" min="16x16" max="1920x1088" />
-                <Feature name="secure-playback" required="true" />
-                <Feature name="adaptive-playback"/>
-                <Feature name="can-swap-width-height" value="1" />
-                <Limit name="concurrent-instances" max="1" />
-                <Limit name="performance-point-1920x1088" value="30" />
-            </Type>
+            <Limit name="size" min="16x16" max="1920x1088" />
+            <Quirk name="wants-NAL-fragments" />
+            <Feature name="secure-playback" required="true" />
+            <Feature name="adaptive-playback"/>
+            <Feature name="can-swap-width-height" value="1" />
+            <Limit name="concurrent-instances" max="1" />
+            <Limit name="performance-point-1920x1088" value="30" />
         </MediaCodec>
         <MediaCodec name="c2.mtk.heif.decoder" type="image/vnd.android.heic" >
             <Alias name="OMX.MTK.VIDEO.DECODER.HEIF" />
