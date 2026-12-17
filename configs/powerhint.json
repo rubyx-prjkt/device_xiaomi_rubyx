@@ -455,12 +455,6 @@
     },
     {
       "PowerHint": "DISPLAY_UPDATE_IMMINENT",
-      "Node": "GPUCustomBoostFreq",
-      "Duration": 80,
-      "Value": "16"
-    },
-    {
-      "PowerHint": "DISPLAY_UPDATE_IMMINENT",
       "Node": "TAUclampMin",
       "Duration": 80,
       "Value": "20"
