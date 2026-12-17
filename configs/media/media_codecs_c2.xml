@@ -12,6 +12,14 @@
         <Variant name="slow-cpu" enabled="false" />
     </Settings>
     <Decoders>
+        <MediaCodec name="c2.mtk.adpcm-ms.decoder" type="audio/x-adpcm-ms">
+            <Alias name="OMX.MTK.AUDIO.DECODER.ADPCM.MS" />
+            <Limit name="channel-count" max="8" />
+        </MediaCodec>
+        <MediaCodec name="c2.mtk.adpcm-dvi-ima.decoder" type="audio/x-adpcm-dvi-ima">
+            <Alias name="OMX.MTK.AUDIO.DECODER.ADPCM.DVI" />
+            <Limit name="channel-count" max="8" />
+        </MediaCodec>
         <MediaCodec name="c2.mtk.ape.decoder" type="audio/ape">
             <Alias name="OMX.MTK.AUDIO.DECODER.APE" />
             <Limit name="channel-count" max="2" />
