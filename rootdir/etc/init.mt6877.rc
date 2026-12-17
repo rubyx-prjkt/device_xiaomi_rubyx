@@ -22,6 +22,8 @@ on init
     chown system system /dev/cpuctl/top-app/cpu.uclamp.min
     chmod 0664 /dev/cpuctl/foreground/cpu.uclamp.min
     chown system system /dev/cpuctl/foreground/cpu.uclamp.min
+    chmod 0664 /dev/cpuctl/restricted/cpu.uclamp.min
+    chown system system /dev/cpuctl/restricted/cpu.uclamp.min
     chmod 0664 /dev/cpuctl/camera-daemon/cpu.uclamp.min
     chown system system /dev/cpuctl/camera-daemon/cpu.uclamp.min
 
