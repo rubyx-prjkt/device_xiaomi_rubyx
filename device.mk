@@ -154,6 +154,9 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.composer@2.3-service \
     android.hardware.memtrack-service.mediatek
 
+PRODUCT_COPY_FILES += \
+    $(DEVICE_PATH)/configs/display/display_id_4627039422300187648.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4627039422300187648.xml
+
 $(call soong_config_set_bool,stagefright,target_disable_thumbnail_block_model,true)
 
 # Dolby
