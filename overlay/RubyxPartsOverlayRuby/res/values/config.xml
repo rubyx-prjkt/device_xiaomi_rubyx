@@ -105,5 +105,5 @@
     <!-- Charging current limit -->
     <bool name="config_charge_limit_supported">true</bool>
     <string name="config_charge_current_node" translatable="false">/sys/class/power_supply/battery/thermal_limit_fcc</string>
-    <integer name="config_charge_max_ua">0</integer>
+    <integer name="config_charge_max_ma">6000</integer>
 </resources>
