@@ -26,14 +26,6 @@ on init
     write /sys/block/sdb/queue/nr_requests 256
     write /sys/block/sdc/queue/nr_requests 256
 
-    # update cpus for cpuset cgroup
-    write /dev/cpuset/top-app/cpus 0-7
-    write /dev/cpuset/foreground/cpus 0-7
-    write /dev/cpuset/background/cpus 0-2
-    write /dev/cpuset/system-background/cpus 0-3
-    write /dev/cpuset/restricted/cpus 0-3
-    write /dev/cpuset/camera-daemon/cpus 0-7
-
     # Disable Kernel Logging
     write /proc/sys/kernel/printk_devkmsg off
 
@@ -81,6 +73,14 @@ on enable-low-power
     write /sys/module/ged/parameters/deboost_reduce 0
     write /sys/module/ged/parameters/ged_smart_boost 1
 
+    # Runtime cpuset configuration
+    write /dev/cpuset/top-app/cpus 0-7
+    write /dev/cpuset/foreground/cpus 0-7
+    write /dev/cpuset/background/cpus 0-2
+    write /dev/cpuset/system-background/cpus 0-3
+    write /dev/cpuset/restricted/cpus 0-7
+    write /dev/cpuset/camera-daemon/cpus 0-7
+
     # Utilization Clamping
     # Tuning
     write /proc/sys/kernel/sched_util_clamp_min_rt_default 128
@@ -96,6 +96,10 @@ on enable-low-power
     write /dev/cpuctl/system/cpu.shares 20480
 
     # Configure clamps for standard task groups.
+    # restricted
+    write /dev/cpuctl/restricted/cpu.uclamp.latency_sensitive 1
+    write /dev/cpuctl/restricted/cpu.shares 20480
+
     # system-background
     write /dev/cpuctl/system-background/cpu.uclamp.latency_sensitive 0
     write /dev/cpuctl/system-background/cpu.uclamp.max 40
@@ -113,6 +117,12 @@ on enable-low-power
     write /dev/cpuctl/foreground/cpu.uclamp.max max
     write /dev/cpuctl/foreground/cpu.uclamp.min 0
     write /dev/cpuctl/foreground/cpu.shares 20480
+
+    # foreground_window
+    write /dev/cpuctl/foreground_window/cpu.uclamp.latency_sensitive 1
+    write /dev/cpuctl/foreground_window/cpu.uclamp.max max
+    write /dev/cpuctl/foreground_window/cpu.uclamp.min 0
+    write /dev/cpuctl/foreground_window/cpu.shares 20480
 
     # top-app
     write /dev/cpuctl/top-app/cpu.uclamp.latency_sensitive 1
