@@ -319,19 +319,19 @@
       "PowerHint": "INTERACTION",
       "Node": "TAUclampMin",
       "Duration": 0,
-      "Value": "20"
+      "Value": "60"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "RestrictedUclampMin",
       "Duration": 0,
-      "Value": "20"
+      "Value": "80"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "FGUclampMin",
       "Duration": 0,
-      "Value": "20"
+      "Value": "60"
     },
     {
       "PowerHint": "INTERACTION",
