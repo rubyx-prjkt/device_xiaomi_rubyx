@@ -1,2 +1,3 @@
 add_hwservice(hal_dvs_default, hal_dvs_hwservice)
 allow hal_dvs_default hal_dvs_hwservice:hwservice_manager find;
+allow hal_dvs_client hal_dvs_hwservice:hwservice_manager find;
