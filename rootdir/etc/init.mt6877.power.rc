@@ -102,13 +102,13 @@ on enable-low-power
 
     # system-background
     write /dev/cpuctl/system-background/cpu.uclamp.latency_sensitive 0
-    write /dev/cpuctl/system-background/cpu.uclamp.max 40
+    write /dev/cpuctl/system-background/cpu.uclamp.max 16
     write /dev/cpuctl/system-background/cpu.uclamp.min 0
     write /dev/cpuctl/system-background/cpu.shares 1024
 
     # background
     write /dev/cpuctl/background/cpu.uclamp.latency_sensitive 0
-    write /dev/cpuctl/background/cpu.uclamp.max 20
+    write /dev/cpuctl/background/cpu.uclamp.max 12
     write /dev/cpuctl/background/cpu.uclamp.min 0
     write /dev/cpuctl/background/cpu.shares 1024
 
@@ -143,8 +143,8 @@ on enable-low-power
     write /dev/cpuctl/camera-daemon/cpu.shares 20480
 
     # Dex2Oat
-    write /dev/cpuctl/dex2oat/cpu.uclamp.latency_sensitive 1
-    write /dev/cpuctl/dex2oat/cpu.uclamp.max max
+    write /dev/cpuctl/dex2oat/cpu.uclamp.latency_sensitive 0
+    write /dev/cpuctl/dex2oat/cpu.uclamp.max 16
     write /dev/cpuctl/dex2oat/cpu.uclamp.min 0
     write /dev/cpuctl/dex2oat/cpu.shares 1024
 
