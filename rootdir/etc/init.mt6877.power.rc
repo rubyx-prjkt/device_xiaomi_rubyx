@@ -71,6 +71,9 @@ on enable-low-power
     write /sys/module/ged/parameters/deboost_reduce 0
     write /sys/module/ged/parameters/ged_smart_boost 1
 
+    # FPSGO
+    write /sys/kernel/fpsgo/common/fpsgo_enable 0
+
     # Runtime cpuset configuration
     write /dev/cpuset/top-app/cpus 0-7
     write /dev/cpuset/foreground/cpus 0-7
