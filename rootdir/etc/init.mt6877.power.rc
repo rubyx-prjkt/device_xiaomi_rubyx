@@ -52,12 +52,11 @@ on enable-low-power
     write /sys/block/sda/queue/nr_requests 128
     write /sys/block/sdb/queue/nr_requests 128
     write /sys/block/sdc/queue/nr_requests 128
-    write /sys/block/dm-0/queue/read_ahead_kb 128
-    write /sys/block/dm-1/queue/read_ahead_kb 128
-    write /sys/block/dm-2/queue/read_ahead_kb 128
-    write /sys/block/dm-3/queue/read_ahead_kb 128
-    write /sys/block/dm-4/queue/read_ahead_kb 128
-    write /sys/block/dm-5/queue/read_ahead_kb 128
+    write /sys/block/${dev.mnt.dev.root}/queue/read_ahead_kb 128
+    write /sys/block/${dev.mnt.dev.system_ext}/queue/read_ahead_kb 128
+    write /sys/block/${dev.mnt.dev.product}/queue/read_ahead_kb 128
+    write /sys/block/${dev.mnt.dev.vendor}/queue/read_ahead_kb 128
+    write /sys/block/${dev.mnt.dev.data}/queue/read_ahead_kb 128
 
     # Reclaim tuning
     write /proc/sys/vm/watermark_scale_factor 10
