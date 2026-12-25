@@ -1,2 +1,2 @@
-ro.surface_flinger.uclamp.min=280
+ro.surface_flinger.uclamp.min=260
 pm.dexopt.boot-after-ota=verify
