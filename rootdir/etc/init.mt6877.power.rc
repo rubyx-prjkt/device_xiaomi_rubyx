@@ -60,8 +60,20 @@ on enable-low-power
     write /sys/block/${dev.mnt.dev.data}/queue/read_ahead_kb 128
 
     # Reclaim tuning
-    write /proc/sys/vm/watermark_scale_factor 10
+    write /proc/sys/vm/swappiness 60
+    write /proc/sys/vm/watermark_scale_factor 50
     write /proc/sys/vm/vfs_cache_pressure 100
+    write /proc/sys/vm/compaction_proactiveness 0
+    write /proc/sys/vm/stat_interval 10
+    write /sys/kernel/mm/lru_gen/min_ttl_ms 1000
+    write /sys/kernel/mm/transparent_hugepage/hugepages-2048kB/enabled never
+    write /sys/kernel/mm/transparent_hugepage/hugepages-64kB/enabled madvise
+    write /sys/kernel/mm/transparent_hugepage/hugepages-16kB/enabled always
+    write /sys/kernel/mm/transparent_hugepage/defrag never
+    write /sys/kernel/mm/transparent_hugepage/khugepaged/scan_sleep_millisecs 60000
+    write /sys/kernel/mm/transparent_hugepage/hugepages-2048kB/shmem_enabled never
+    write /sys/kernel/mm/transparent_hugepage/hugepages-64kB/shmem_enabled advise
+    write /sys/kernel/mm/transparent_hugepage/hugepages-16kB/shmem_enabled advise
 
     # GED tuning
     write /sys/kernel/ged/hal/dvfs_margin_value 130

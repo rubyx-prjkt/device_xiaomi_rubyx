@@ -1,0 +1,2 @@
+on property:persist.sys.ax_mem.swappiness=100
+    write /proc/sys/vm/swappiness 60
