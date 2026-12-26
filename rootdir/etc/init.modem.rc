@@ -20,6 +20,30 @@ on early-init
     write /sys/class/net/ccmni19/queues/rx-0/rps_cpus "0D"
     write /sys/class/net/ccmni20/queues/rx-0/rps_cpus "0D"
 
+    # Derive IPv6 addresses from the interface identifier assigned by the modem
+    # instead of generating a random one
+    write /proc/sys/net/ipv6/conf/ccmni0/addr_gen_mode 1
+    write /proc/sys/net/ipv6/conf/ccmni1/addr_gen_mode 1
+    write /proc/sys/net/ipv6/conf/ccmni2/addr_gen_mode 1
+    write /proc/sys/net/ipv6/conf/ccmni3/addr_gen_mode 1
+    write /proc/sys/net/ipv6/conf/ccmni4/addr_gen_mode 1
+    write /proc/sys/net/ipv6/conf/ccmni5/addr_gen_mode 1
+    write /proc/sys/net/ipv6/conf/ccmni6/addr_gen_mode 1
+    write /proc/sys/net/ipv6/conf/ccmni7/addr_gen_mode 1
+    write /proc/sys/net/ipv6/conf/ccmni8/addr_gen_mode 1
+    write /proc/sys/net/ipv6/conf/ccmni9/addr_gen_mode 1
+    write /proc/sys/net/ipv6/conf/ccmni10/addr_gen_mode 1
+    write /proc/sys/net/ipv6/conf/ccmni11/addr_gen_mode 1
+    write /proc/sys/net/ipv6/conf/ccmni12/addr_gen_mode 1
+    write /proc/sys/net/ipv6/conf/ccmni13/addr_gen_mode 1
+    write /proc/sys/net/ipv6/conf/ccmni14/addr_gen_mode 1
+    write /proc/sys/net/ipv6/conf/ccmni15/addr_gen_mode 1
+    write /proc/sys/net/ipv6/conf/ccmni16/addr_gen_mode 1
+    write /proc/sys/net/ipv6/conf/ccmni17/addr_gen_mode 1
+    write /proc/sys/net/ipv6/conf/ccmni18/addr_gen_mode 1
+    write /proc/sys/net/ipv6/conf/ccmni19/addr_gen_mode 1
+    write /proc/sys/net/ipv6/conf/ccmni20/addr_gen_mode 1
+
     write /proc/sys/net/core/netdev_max_backlog 50000
     write /proc/sys/net/ipv4/ipfrag_high_thresh 20971520
 
