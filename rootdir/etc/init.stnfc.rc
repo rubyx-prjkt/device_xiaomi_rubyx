@@ -32,5 +32,4 @@ on early-init && property:ro.boot.hwc=IN
 
 on post-fs && property:ro.boot.product.vendor.sku=nfc
     enable vendor.st_nfc_hal_service
-    enable vendor.secure_element
     enable mtk_secure_element_hal_service
