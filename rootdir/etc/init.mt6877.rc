@@ -64,12 +64,10 @@ on fs
     # mount fstab
     mount_all --early
 
-    # start zram swap
-    write /sys/block/zram0/comp_algorithm lz4
+    # Swap tuning
     write /proc/sys/vm/page-cluster 0
     write /proc/sys/vm/swappiness 60
     write /sys/kernel/mm/swap/vma_ra_enabled false
-    swapon_all /vendor/etc/fstab.mt6877
 
     # mount rescue
     mount ext4 /dev/block/by-name/rescue /mnt/rescue noatime
@@ -603,3 +601,7 @@ on boot
     write /sys/block/sda/queue/scheduler mq-deadline
     write /sys/block/sdb/queue/scheduler mq-deadline
     write /sys/block/sdc/queue/scheduler mq-deadline
+
+on property:sys.boot_completed=1 && property:mmd.enabled_aconfig=false
+    write /sys/block/zram0/comp_algorithm lz4
+    swapon_all /vendor/etc/fstab.mt6877
