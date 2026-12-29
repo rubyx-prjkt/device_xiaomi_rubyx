@@ -141,6 +141,21 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libaudioclient_shim.so'),
 
     # Skip RefBase's CallStack dump and continue at the destructor cleanup.
+    'vendor/lib64/egl/libGLES_mali.so': blob_fixup()
+        .binary_regex_replace(b'libladder.so\0', b'libauxfix.so\0')
+        .binary_regex_replace(b'graphics.common-V5-ndk.so\0', b'graphics.common-V7-ndk.so\0'),
+    'vendor/lib64/libgpud.so': blob_fixup()
+        .binary_regex_replace(b'graphics.common-V5-ndk.so\0', b'graphics.common-V7-ndk.so\0'),
+
+    # Camera OpenCL programs are precompiled for the r32p1 driver.
+    'vendor/lib64/egl/libGLES_ml32.so': blob_fixup()
+        .binary_regex_replace(b'libGLES_mali.so\0', b'libGLES_ml32.so\0')
+        .binary_regex_replace(b'libgpud.so\0', b'libgp32.so\0'),
+    'vendor/lib64/libgp32.so': blob_fixup()
+        .binary_regex_replace(b'libgpud.so\0', b'libgp32.so\0'),
+    'vendor/lib64/libOpenCL.so': blob_fixup()
+        .binary_regex_replace(b'libGLES_mali.so\0', b'libGLES_ml32.so\0'),
+
     'vendor/lib64/libutils_mtk.so': blob_fixup()
         .sig_replace(
             '68 00 00 B0 08 01 45 F9 88 04 00 B5',
