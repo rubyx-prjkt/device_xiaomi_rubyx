@@ -388,6 +388,7 @@ ro.vendor.mtk_tee_gp_support=1
 ro.usb.uvc.enabled=true
 
 # HWUI
+debug.hwui.renderer=skiavk
 debug.hwui.target_cpu_time_percent=70
 debug.hwui.use_hint_manager=true
 debug.hwui.use_buffer_age=true
